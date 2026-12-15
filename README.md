@@ -15,11 +15,33 @@ I am a final-year B.Tech student in AI and Data Science in Pune, working on AI s
 
 ## Research
 
-- **Multi-agent collusion.** At Apart Research, we tested whether collusion between LLM agents can be detected from their logs. A two-line detector reached 0.900 AUROC, while LLM monitors scored 0.32 to 0.66 in a pre-registered replication.
-- **Adversarial prompts.** I found that 52.5% of a jailbreak benchmark had leaked into my training data. After retraining on clean splits, detection of unseen attacks rose from 8% to 96%. Published as two papers on Zenodo.
-- **Agent repair.** I replay failing agent runs with one change at a time to see which repairs actually work. Early results show that wording matters: one clause raised recovery by +0.30 over a placebo.
-- **Agent control.** I study who or what is steering an agent, and what evidence in a trace tells a rogue agent, a malicious operator and injected content apart.
-- **Deterministic agents.** I build runtimes that let an agent act without the LLM only after its behaviour has been verified, and hand anything new back to the model.
+<table>
+<tr>
+<td width="25%"><b>Multi-agent collusion</b><br><sub>Apart Research · pre-registered</sub></td>
+<td>Can collusion between LLM agents be caught from their logs? A two-line detector beat every LLM monitor, which scored 0.32 to 0.66.</td>
+<td width="17%" align="center"><h3>0.900</h3><sub>AUROC</sub></td>
+</tr>
+<tr>
+<td><b>Adversarial prompts</b><br><sub>Two papers on Zenodo</sub></td>
+<td>Found that 52.5% of a jailbreak benchmark had leaked into my training data, then retrained on clean splits.</td>
+<td align="center"><h3>8% → 96%</h3><sub>unseen-attack detection</sub></td>
+</tr>
+<tr>
+<td><b>Agent repair</b><br><sub>Counterfactual replay · early</sub></td>
+<td>Replaying failing agent runs with one change at a time, to see which repairs really work.</td>
+<td align="center"><h3>+0.30</h3><sub>recovery over placebo</sub></td>
+</tr>
+<tr>
+<td><b>Deterministic agents</b><br><sub>Synthetic benchmark</sub></td>
+<td>Runtimes that let an agent act without the LLM only after its behaviour is verified, and hand anything new back to the model.</td>
+<td align="center"><h3>0</h3><sub>wrong actions</sub></td>
+</tr>
+<tr>
+<td><b>Agent control</b><br><sub>Apart Research · ongoing</sub></td>
+<td>Which signals in a trace tell a rogue agent, a malicious operator and injected content apart.</td>
+<td align="center"><sub>in progress</sub></td>
+</tr>
+</table>
 
 ## How I work
 
