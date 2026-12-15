@@ -15,33 +15,11 @@ I am a final-year B.Tech student in AI and Data Science in Pune, working on AI s
 
 ## Research
 
-<table>
-<tr>
-<td width="25%"><b>Multi-agent collusion</b><br><sub>Apart Research · pre-registered</sub></td>
-<td>Can collusion between LLM agents be caught from their logs? A two-line detector beat every LLM monitor, which scored 0.32 to 0.66.</td>
-<td width="17%" align="center"><h3>0.900</h3><sub>AUROC</sub></td>
-</tr>
-<tr>
-<td><b>Adversarial prompts</b><br><sub>Two papers on Zenodo</sub></td>
-<td>Found that 52.5% of a jailbreak benchmark had leaked into my training data, then retrained on clean splits.</td>
-<td align="center"><h3>8% → 96%</h3><sub>unseen-attack detection</sub></td>
-</tr>
-<tr>
-<td><b>Agent repair</b><br><sub>Counterfactual replay · early</sub></td>
-<td>Replaying failing agent runs with one change at a time, to see which repairs really work.</td>
-<td align="center"><h3>+0.30</h3><sub>recovery over placebo</sub></td>
-</tr>
-<tr>
-<td><b>Deterministic agents</b><br><sub>Synthetic benchmark</sub></td>
-<td>Runtimes that let an agent act without the LLM only after its behaviour is verified, and hand anything new back to the model.</td>
-<td align="center"><h3>0</h3><sub>wrong actions</sub></td>
-</tr>
-<tr>
-<td><b>Agent control</b><br><sub>Apart Research · ongoing</sub></td>
-<td>Which signals in a trace tell a rogue agent, a malicious operator and injected content apart.</td>
-<td align="center"><sub>in progress</sub></td>
-</tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/research-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/research-light.svg" />
+  <img alt="Research. Multi-agent collusion: a two-line detector reached 0.900 AUROC and beat every LLM monitor. Adversarial prompts: unseen-attack detection rose from 8% to 96%. Agent repair: +0.30 recovery over placebo. Deterministic agents: 0 wrong actions on a synthetic benchmark. Now working on agent control." src="assets/research-light.svg" width="100%" />
+</picture>
 
 ## How I work
 
