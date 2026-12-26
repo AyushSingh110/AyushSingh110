@@ -1,6 +1,19 @@
-### Hi, I am Ayush Singh
+<div align="center">
 
-[Portfolio](https://portfolio.ayushsingh355vns.workers.dev/) · [LinkedIn](https://linkedin.com/in/ayush-singh-27a589285) · [DEV](https://dev.to/ayush_singh321) · [Email](mailto:ayushsingh15vns@gmail.com)
+<h1>Hi, I am Ayush Singh</h1>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/typing-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/typing-light.svg" />
+  <img alt="I build LLM agents, then test where they break." src="assets/typing-light.svg" />
+</picture>
+
+<a href="https://portfolio.ayushsingh355vns.workers.dev/"><img src="https://img.shields.io/badge/Portfolio-24292f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://linkedin.com/in/ayush-singh-27a589285"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://dev.to/ayush_singh321"><img src="https://img.shields.io/badge/DEV-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="DEV" /></a>
+<a href="mailto:ayushsingh15vns@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
+</div>
 
 ---
 

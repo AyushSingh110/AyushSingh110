@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="44" viewBox="0 0 720 44" role="img" aria-label="I build LLM agents, then test where they break. Working on AI safety and agent reliability. Final-year B.Tech in AI and Data Science, Pune.">
+  <style>
+    .line { font: 18px ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; fill: #1f2328; }
+    .still { display: none; }
+    .caret { fill: #0969da; animation: blink 1s steps(2, start) infinite; }
+    @keyframes blink { 0% { opacity: 1 } 50% { opacity: 0 } }
+    .t0 { animation: t0 12.0s infinite; transform-box: fill-box; transform-origin: left center; }
+    @keyframes t0 { 0.00% { transform: scaleX(0); animation-timing-function: steps(47, end); } 12.00% { transform: scaleX(1); } 28.00% { transform: scaleX(1); animation-timing-function: steps(47, end); } 31.67% { transform: scaleX(0); } 100% { transform: scaleX(0); } }
+    .c0 { animation: c0 12.0s infinite, w0 12.0s infinite; }
+    @keyframes c0 { 0.00% { transform: translateX(0); animation-timing-function: steps(47, end); } 12.00% { transform: translateX(507.6px); } 28.00% { transform: translateX(507.6px); animation-timing-function: steps(47, end); } 31.67% { transform: translateX(0); } 100% { transform: translateX(0); } }
+    @keyframes w0 { 0.00% { opacity: 1 } 31.67% { opacity: 1 } 31.68% { opacity: 0 } 100% { opacity: 0 } }
+    .t1 { animation: t1 12.0s infinite; transform-box: fill-box; transform-origin: left center; }
+    @keyframes t1 { 0% { transform: scaleX(0); } 33.33% { transform: scaleX(0); animation-timing-function: steps(43, end); } 45.33% { transform: scaleX(1); } 61.33% { transform: scaleX(1); animation-timing-function: steps(43, end); } 65.00% { transform: scaleX(0); } 100% { transform: scaleX(0); } }
+    .c1 { animation: c1 12.0s infinite, w1 12.0s infinite; }
+    @keyframes c1 { 0% { transform: translateX(0); } 33.33% { transform: translateX(0); animation-timing-function: steps(43, end); } 45.33% { transform: translateX(464.4px); } 61.33% { transform: translateX(464.4px); animation-timing-function: steps(43, end); } 65.00% { transform: translateX(0); } 100% { transform: translateX(0); } }
+    @keyframes w1 { 0% { opacity: 0 } 33.32% { opacity: 0 } 33.33% { opacity: 1 } 65.00% { opacity: 1 } 65.01% { opacity: 0 } 100% { opacity: 0 } }
+    .t2 { animation: t2 12.0s infinite; transform-box: fill-box; transform-origin: left center; }
+    @keyframes t2 { 0% { transform: scaleX(0); } 66.67% { transform: scaleX(0); animation-timing-function: steps(47, end); } 78.67% { transform: scaleX(1); } 94.67% { transform: scaleX(1); animation-timing-function: steps(47, end); } 98.33% { transform: scaleX(0); } 100% { transform: scaleX(0); } }
+    .c2 { animation: c2 12.0s infinite, w2 12.0s infinite; }
+    @keyframes c2 { 0% { transform: translateX(0); } 66.67% { transform: translateX(0); animation-timing-function: steps(47, end); } 78.67% { transform: translateX(507.6px); } 94.67% { transform: translateX(507.6px); animation-timing-function: steps(47, end); } 98.33% { transform: translateX(0); } 100% { transform: translateX(0); } }
+    @keyframes w2 { 0% { opacity: 0 } 66.66% { opacity: 0 } 66.67% { opacity: 1 } 98.33% { opacity: 1 } 98.34% { opacity: 0 } 100% { opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) {
+      .anim { display: none; }
+      .still { display: inline; }
+    }
+  </style>
+  <g class="anim">
+  <clipPath id="k0"><rect class="t0" x="106.2" y="6" width="507.6" height="32"/></clipPath>
+  <text class="line" x="106.2" y="28" textLength="507.6" lengthAdjust="spacing" clip-path="url(#k0)">I build LLM agents, then test where they break.</text>
+  <g class="c0"><rect class="caret" x="108.2" y="12" width="9" height="20"/></g>
+  <clipPath id="k1"><rect class="t1" x="127.8" y="6" width="464.4" height="32"/></clipPath>
+  <text class="line" x="127.8" y="28" textLength="464.4" lengthAdjust="spacing" clip-path="url(#k1)">Working on AI safety and agent reliability.</text>
+  <g class="c1"><rect class="caret" x="129.8" y="12" width="9" height="20"/></g>
+  <clipPath id="k2"><rect class="t2" x="106.2" y="6" width="507.6" height="32"/></clipPath>
+  <text class="line" x="106.2" y="28" textLength="507.6" lengthAdjust="spacing" clip-path="url(#k2)">Final-year B.Tech in AI and Data Science, Pune.</text>
+  <g class="c2"><rect class="caret" x="108.2" y="12" width="9" height="20"/></g>
+  </g>
+  <text class="line still" x="106.2" y="28">I build LLM agents, then test where they break.</text>
+</svg>
